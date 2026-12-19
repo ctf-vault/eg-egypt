@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: 0xl4ugh-ctf
+name: 0xL4ugh
+country: EG
+organizer:
+  name: 0xL4ugh
+  website: null
+website: https://0xl4ugh.ctf.ae/
+description: 0xL4ugh is a capture-the-flag competition organised by 0xL4ugh. The archive contains 2 edition(s), from 2021 to 2024.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/579/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1248
+  url: https://ctftime.org/event/1248/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2587
+  url: https://ctftime.org/event/2587/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/0xL4ugh
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
